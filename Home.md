@@ -2,11 +2,11 @@ Download: https://mcreator.net/plugin/114284/minecraft-forge-1201-mod-generator
 
 # 2025.2-1.1.0
 
-Backports from EAP 2025.2.xxxxx:
+Backports from EAP 2025.2.xxxxx []:
 
 * TBD
 
-Backports from EAP 2025.2.16617 (locked):
+Backports from EAP 2025.2.16617 [LOCKED - https://github.com/MCreator/MCreator/compare/2025.1.13416...2025.2.16617]:
 
 * Blocks: Added support for note block instrument, ignited by lava, and block set type parameters
 * Added support for optional tags
