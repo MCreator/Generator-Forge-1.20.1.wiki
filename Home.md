@@ -6,7 +6,7 @@ Backports from EAP 2025.2.xxxxx:
 
 * TBD
 
-Backports from EAP 2025.2.16617:
+Backports from EAP 2025.2.16617 (locked):
 
 * Blocks: Added support for note block instrument, ignited by lava, and block set type parameters
 * Added support for optional tags
