@@ -15,7 +15,8 @@ Backports from EAP 2025.2.16617 [LOCKED - https://github.com/MCreator/MCreator/c
 * Added support for basic animations for blocks with Java models
 * [Bugfix] Custom GUI buttons did not reappear after visibility state changes
 
-Other: 
+Other:
 
+* Switched build toolkit to MDG
 * Improved generated code
 * [Bugfix] Some other minor improvements and fixes
