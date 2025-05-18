@@ -4,6 +4,10 @@ Download: https://mcreator.net/plugin/114284/minecraft-forge-1201-mod-generator
 
 Backports from EAP 2025.2.20614 [WIP - https://github.com/MCreator/MCreator/compare/2025.2.16617...2025.2.20614]:
 
+* [Bugfix] Player right-click global procedure triggers fired inconsistently in some cases
+
+TODO
+
 * [ ] https://github.com/MCreator/MCreator/commit/0a9c29b167260b5ef41d42c478573c22e629cedc
 * [ ] https://github.com/MCreator/MCreator/commit/e8000cd4ce5ef196357b723ef64f752a689f89b6
 * [ ] https://github.com/MCreator/MCreator/commit/996cc23c7d197543d02ab87f6492874f4dbfb318
@@ -19,7 +23,6 @@ Backports from EAP 2025.2.20614 [WIP - https://github.com/MCreator/MCreator/comp
 * [ ] https://github.com/MCreator/MCreator/commit/4de5ef33e300ea0129a7a1f91b9c691212fe9352
 * [ ] https://github.com/MCreator/MCreator/commit/f5cde529a2168df1548a4ce2af6ffca570db77ba
 * [ ] https://github.com/MCreator/MCreator/commit/8ac87883f116a081120a85b358e701d424271b04
-* [ ] https://github.com/MCreator/MCreator/commit/d4b6aa4e19d06232c05522c0b1913a76658e6be0
 
 Backports from EAP 2025.2.16617 [LOCKED - https://github.com/MCreator/MCreator/compare/2025.1.13416...2025.2.16617]:
 
