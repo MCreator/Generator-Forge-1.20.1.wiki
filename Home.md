@@ -2,7 +2,7 @@ Download: https://mcreator.net/plugin/114284/minecraft-forge-1201-mod-generator
 
 # 2025.2-1.1.0
 
-Backports from EAP 2025.2.xxxxx [TODO - https://github.com/MCreator/MCreator/compare/2025.2.16617...master]:
+Backports from EAP 2025.2.20614 [WIP - https://github.com/MCreator/MCreator/compare/2025.2.16617...2025.2.20614]:
 
 * TBD
 
