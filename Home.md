@@ -6,13 +6,13 @@ Backports from EAP 2025.2.20614 [WIP - https://github.com/MCreator/MCreator/comp
 
 * Allow executing procedures with null dependencies
 * Added parameter to projectile mod element to disable gravity
+* Allow using tags for plant "Can be placed on" list
 * [Bugfix] Has entity attribute procedure block did not work correctly in some cases
 * [Bugfix] Player right-click global procedure triggers fired inconsistently in some cases
 
 TODO
 
 * [ ] https://github.com/MCreator/MCreator/commit/0a9c29b167260b5ef41d42c478573c22e629cedc
-* [ ] https://github.com/MCreator/MCreator/commit/e8000cd4ce5ef196357b723ef64f752a689f89b6
 * [ ] https://github.com/MCreator/MCreator/commit/996cc23c7d197543d02ab87f6492874f4dbfb318
 * [ ] https://github.com/MCreator/MCreator/commit/507615ee325443e78a3ea01205e5bedc76904613
 * [ ] https://github.com/MCreator/MCreator/commit/ca318949aba785dee2518a83b0080ba2fb83e2e9
