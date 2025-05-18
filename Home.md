@@ -4,6 +4,9 @@ Download: https://mcreator.net/plugin/114284/minecraft-forge-1201-mod-generator
 
 Backports from EAP 2025.2.20614 [WIP - https://github.com/MCreator/MCreator/compare/2025.2.16617...2025.2.20614]:
 
+* Allow executing procedures with null dependencies
+* Added parameter to projectile mod element to disable gravity
+* [Bugfix] Has entity attribute procedure block did not work correctly in some cases
 * [Bugfix] Player right-click global procedure triggers fired inconsistently in some cases
 
 TODO
@@ -18,10 +21,6 @@ TODO
 * [ ] https://github.com/MCreator/MCreator/commit/1df1301defa798e5b764de71790d8cc65f78ee5e
 * [ ] https://github.com/MCreator/MCreator/commit/927fc6a88becc7bd6fd224ced32d097142ce211e
 * [ ] https://github.com/MCreator/MCreator/commit/2077c933506d431f7d97fd2a200bfec3264f10e4
-* [ ] https://github.com/MCreator/MCreator/commit/5e10860b28ff9da3081fefd2cd629c47aafba9ef
-* [ ] https://github.com/MCreator/MCreator/commit/09df43afec08cfd1da9adf3f34ef7dc7ec7c09cd
-* [ ] https://github.com/MCreator/MCreator/commit/4de5ef33e300ea0129a7a1f91b9c691212fe9352
-* [ ] https://github.com/MCreator/MCreator/commit/f5cde529a2168df1548a4ce2af6ffca570db77ba
 * [ ] https://github.com/MCreator/MCreator/commit/8ac87883f116a081120a85b358e701d424271b04
 
 Backports from EAP 2025.2.16617 [LOCKED - https://github.com/MCreator/MCreator/compare/2025.1.13416...2025.2.16617]:
