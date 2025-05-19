@@ -14,7 +14,6 @@ Backports from EAP 2025.2.20614 [WIP - https://github.com/MCreator/MCreator/comp
 
 TODO
 
-* [ ] https://github.com/MCreator/MCreator/commit/507615ee325443e78a3ea01205e5bedc76904613
 * [ ] https://github.com/MCreator/MCreator/commit/151ea200cd39dc4808f6263c9b83abc1435d8d76
 * [ ] https://github.com/MCreator/MCreator/commit/ce95cf853e1c7063a70b19a9405cc8855adb1cd1
 * [ ] https://github.com/MCreator/MCreator/commit/1df1301defa798e5b764de71790d8cc65f78ee5e
