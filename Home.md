@@ -7,7 +7,7 @@ Backports from EAP 2025.2.20614 [WIP - https://github.com/MCreator/MCreator/comp
 * Allow executing procedures with null dependencies
 * Added parameter to projectile mod element to disable gravity
 * Allow using tags for plant "Can be placed on" list
-* Custom block conditional animations
+* Custom conditional block Java model animations
 * GUI text field and checkbox procedures now operate in any context where entity dependency is available
 * GUI text field and checkbox value procedures now work on both client- and server-side
 * [Bugfix] Has entity attribute procedure block did not work correctly in some cases
