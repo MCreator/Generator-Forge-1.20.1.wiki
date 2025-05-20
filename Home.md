@@ -2,8 +2,9 @@ Download: https://mcreator.net/plugin/114284/minecraft-forge-1201-mod-generator
 
 # 2025.2-1.1.0
 
-Backports from EAP 2025.2.20614 [WIP - https://github.com/MCreator/MCreator/compare/2025.2.16617...2025.2.20614]:
+Backports from EAP 2025.2.20614 [LOCKED - https://github.com/MCreator/MCreator/compare/2025.2.16617...2025.2.20614]:
 
+* Support for 2D icons for items/tools in GUI
 * Allow executing procedures with null dependencies
 * Added parameter to projectile mod element to disable gravity
 * Allow using tags for plant "Can be placed on" list
@@ -14,10 +15,6 @@ Backports from EAP 2025.2.20614 [WIP - https://github.com/MCreator/MCreator/comp
 * GUI text field and checkbox value procedures now work on both client- and server-side
 * [Bugfix] Has entity attribute procedure block did not work correctly in some cases
 * [Bugfix] Player right-click global procedure triggers fired inconsistently in some cases
-
-TODO
-
-* [ ] https://github.com/MCreator/MCreator/commit/ce95cf853e1c7063a70b19a9405cc8855adb1cd1
 
 Backports from EAP 2025.2.16617 [LOCKED - https://github.com/MCreator/MCreator/compare/2025.1.13416...2025.2.16617]:
 
