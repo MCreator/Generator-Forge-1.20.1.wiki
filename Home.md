@@ -2,7 +2,7 @@ Download: https://mcreator.net/plugin/114284/minecraft-forge-1201-mod-generator
 
 # 2025.2-1.1.0
 
-Backports from EAP 2025.2.TODO [TODO - https://github.com/MCreator/MCreator/compare/2025.2.20614...TODO]:
+Backports from EAP 2025.2.24711 [TODO - https://github.com/MCreator/MCreator/compare/2025.2.20614...2025.2.24711]:
 
 * [ ] TODO
 * [ ] Additional check: check how switching between 1.21.4 and 1.20.1 works in both directions with new non-invasive workspace cleanup
