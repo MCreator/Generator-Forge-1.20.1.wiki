@@ -25,8 +25,10 @@ Backports from EAP 2025.2.24711 [TODO - https://github.com/MCreator/MCreator/com
 * https://github.com/MCreator/MCreator/commit/d04706524e959ad958a7e44467df843022bafdbc
 * https://github.com/MCreator/MCreator/commit/0a427985d94b337cbdba4b7a967ce2b1d786cafe
 * https://github.com/MCreator/MCreator/commit/d1da83a146436461950cb85abba3ec09c22f801b
-* Additional check: check how switching between 1.21.4 and 1.20.1 works in both directions with new non-invasive workspace cleanup
+* [Bugfix] Setting entity attack target to null using procedures didn't work
 * [Bugfix] Item mod element failed to generate in some cases
+
+Additional check: check how switching between 1.21.4 and 1.20.1 works in both directions with new non-invasive workspace cleanup
 
 Backports from EAP 2025.2.20614 [LOCKED - https://github.com/MCreator/MCreator/compare/2025.2.16617...2025.2.20614]:
 
