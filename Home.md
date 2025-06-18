@@ -19,8 +19,8 @@ Backports from EAP 2025.2.24711 [TODO - https://github.com/MCreator/MCreator/com
 * https://github.com/MCreator/MCreator/commit/d3f913a894e7bf45faaab4e84ad1338c5fa94bfe
 * https://github.com/MCreator/MCreator/commit/68de7d827954f25ff261ac9256980caaaf3e82dd
 * https://github.com/MCreator/MCreator/commit/d04706524e959ad958a7e44467df843022bafdbc
-* https://github.com/MCreator/MCreator/commit/d1da83a146436461950cb85abba3ec09c22f801b
 * Added new plant and fluid parameter: is ignited by lava
+* Added procedure dependency amount to the "taken from GUI slot" procedure trigger
 * [Bugfix] Custom item disappeared when dropped using keyboard shortcut with an inventory GUI open
 * [Bugfix] Custom waterloggable double plants crashed the game when placed in some cases
 * [Bugfix] Custom fluids were missing the translation key for mods such as JEI or Mekanism
