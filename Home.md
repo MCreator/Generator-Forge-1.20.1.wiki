@@ -20,6 +20,7 @@ Backports from EAP 2025.2.24711 [TODO - https://github.com/MCreator/MCreator/com
 * Added procedure dependency amount to the "taken from GUI slot" procedure trigger
 * Improved robustness and automated handling of missing references of deleted mod elements
 * [Bugfix] Configured features did not have a default mapping value specified
+* [Bugfix] Custom tooltips over GUI slots caused vanilla and custom tooltips to be shown one over another
 * [Bugfix] Custom item disappeared when dropped using keyboard shortcut with an inventory GUI open
 * [Bugfix] Custom waterloggable double plants crashed the game when placed in some cases
 * [Bugfix] Custom fluids were missing the translation key for mods such as JEI or Mekanism
