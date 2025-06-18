@@ -4,7 +4,7 @@ Download: https://mcreator.net/plugin/114284/minecraft-forge-1201-mod-generator
 
 Backports from EAP 2025.2.24711 [TODO - https://github.com/MCreator/MCreator/compare/2025.2.20614...2025.2.24711]:
 
-* https://github.com/MCreator/MCreator/commit/e04d67ca79f5a81af8ddc39750e1b880cae4b7dd
+
 * https://github.com/MCreator/MCreator/commit/42a922eda8ef9798ae8c17bba102485ec1ddd3c2
 * https://github.com/MCreator/MCreator/commit/82a450043d599f3a1ca5fde49c2b88aab7e4319e
 * https://github.com/MCreator/MCreator/commit/5d3b4470b48d10b9fcd085b288a139916c4a486a
@@ -25,6 +25,7 @@ Backports from EAP 2025.2.24711 [TODO - https://github.com/MCreator/MCreator/com
 * https://github.com/MCreator/MCreator/commit/d04706524e959ad958a7e44467df843022bafdbc
 * https://github.com/MCreator/MCreator/commit/0a427985d94b337cbdba4b7a967ce2b1d786cafe
 * https://github.com/MCreator/MCreator/commit/d1da83a146436461950cb85abba3ec09c22f801b
+* Added "Ignited by lava" setting to fluids and plants
 * [Bugfix] Setting entity attack target to null using procedures didn't work
 * [Bugfix] Item mod element failed to generate in some cases
 
