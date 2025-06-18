@@ -13,9 +13,7 @@ Backports from EAP 2025.2.24711 [TODO - https://github.com/MCreator/MCreator/com
 * https://github.com/MCreator/MCreator/commit/7ca2adf1ebd409e7aabc4cccf37426a77aa2415a
 * https://github.com/MCreator/MCreator/commit/9fa92ae5ba3289afb8064f3e13bbc60bf6ddcd37
 * https://github.com/MCreator/MCreator/commit/1ced4addd2f83e5cf80866eeb6477fbd728f9178
-* https://github.com/MCreator/MCreator/commit/d46eec427f95d5fd247408b68c67138d501fa1c2
 * https://github.com/MCreator/MCreator/commit/7f20157773239527514c965758b6dde46b891451
-* https://github.com/MCreator/MCreator/commit/afe7bccf3d72a3860ecbab6c5a18ab46a5802b45
 * https://github.com/MCreator/MCreator/commit/b56e6c11e2a991eb2c608c0356415de3d8de0928
 * https://github.com/MCreator/MCreator/commit/8317e12ec5d6087410f5db5473b998aba14e7517
 * https://github.com/MCreator/MCreator/commit/99acfc207105dc105e1c3bb09a0ad3477461ce7a
@@ -23,9 +21,9 @@ Backports from EAP 2025.2.24711 [TODO - https://github.com/MCreator/MCreator/com
 * https://github.com/MCreator/MCreator/commit/d3f913a894e7bf45faaab4e84ad1338c5fa94bfe
 * https://github.com/MCreator/MCreator/commit/68de7d827954f25ff261ac9256980caaaf3e82dd
 * https://github.com/MCreator/MCreator/commit/d04706524e959ad958a7e44467df843022bafdbc
-* https://github.com/MCreator/MCreator/commit/0a427985d94b337cbdba4b7a967ce2b1d786cafe
 * https://github.com/MCreator/MCreator/commit/d1da83a146436461950cb85abba3ec09c22f801b
-* Added "Ignited by lava" setting to fluids and plants
+* Added new plant and fluid parameter: is ignited by lava
+* [Bugfix] Custom fluids were missing the translation key for mods such as JEI or Mekanism
 * [Bugfix] Setting entity attack target to null using procedures didn't work
 * [Bugfix] Item mod element failed to generate in some cases
 
