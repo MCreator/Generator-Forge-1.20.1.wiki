@@ -5,16 +5,14 @@ Download: https://mcreator.net/plugin/114284/minecraft-forge-1201-mod-generator
 Backports from EAP 2025.2.24711 [TODO - https://github.com/MCreator/MCreator/compare/2025.2.20614...2025.2.24711]:
 
 
-* https://github.com/MCreator/MCreator/commit/42a922eda8ef9798ae8c17bba102485ec1ddd3c2
 * https://github.com/MCreator/MCreator/commit/82a450043d599f3a1ca5fde49c2b88aab7e4319e
 * https://github.com/MCreator/MCreator/commit/9fa92ae5ba3289afb8064f3e13bbc60bf6ddcd37
 * https://github.com/MCreator/MCreator/commit/1ced4addd2f83e5cf80866eeb6477fbd728f9178
-* https://github.com/MCreator/MCreator/commit/8317e12ec5d6087410f5db5473b998aba14e7517
-* https://github.com/MCreator/MCreator/commit/99acfc207105dc105e1c3bb09a0ad3477461ce7a
 * Added new plant and fluid parameter: is ignited by lava
 * Added procedure dependency amount to the "taken from GUI slot" procedure trigger
 * Improved robustness and automated handling of missing references of deleted mod element
 * Added new world procedure blocks: spawn entity and get its server-side reference
+* Added a new procedure block that allows one to modify supported numerical and logic parameters of global triggers
 * [Bugfix] Custom animal baby entity models were not scaled proportionally with the bounding box
 * [Bugfix] Configured features did not have a default mapping value specified
 * [Bugfix] Custom tooltips over GUI slots caused vanilla and custom tooltips to be shown one over another
