@@ -11,7 +11,6 @@ Backports from EAP 2025.2.24711 [TODO - https://github.com/MCreator/MCreator/com
 * https://github.com/MCreator/MCreator/commit/7ca2adf1ebd409e7aabc4cccf37426a77aa2415a
 * https://github.com/MCreator/MCreator/commit/9fa92ae5ba3289afb8064f3e13bbc60bf6ddcd37
 * https://github.com/MCreator/MCreator/commit/1ced4addd2f83e5cf80866eeb6477fbd728f9178
-* https://github.com/MCreator/MCreator/commit/7f20157773239527514c965758b6dde46b891451
 * https://github.com/MCreator/MCreator/commit/b56e6c11e2a991eb2c608c0356415de3d8de0928
 * https://github.com/MCreator/MCreator/commit/8317e12ec5d6087410f5db5473b998aba14e7517
 * https://github.com/MCreator/MCreator/commit/99acfc207105dc105e1c3bb09a0ad3477461ce7a
@@ -20,6 +19,7 @@ Backports from EAP 2025.2.24711 [TODO - https://github.com/MCreator/MCreator/com
 * https://github.com/MCreator/MCreator/commit/d04706524e959ad958a7e44467df843022bafdbc
 * Added new plant and fluid parameter: is ignited by lava
 * Added procedure dependency amount to the "taken from GUI slot" procedure trigger
+* [Bugfix] Configured features did not have a default mapping value specified
 * [Bugfix] Custom item disappeared when dropped using keyboard shortcut with an inventory GUI open
 * [Bugfix] Custom waterloggable double plants crashed the game when placed in some cases
 * [Bugfix] Custom fluids were missing the translation key for mods such as JEI or Mekanism
