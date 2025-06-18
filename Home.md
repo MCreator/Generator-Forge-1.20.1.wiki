@@ -15,10 +15,10 @@ Backports from EAP 2025.2.24711 [TODO - https://github.com/MCreator/MCreator/com
 * https://github.com/MCreator/MCreator/commit/8317e12ec5d6087410f5db5473b998aba14e7517
 * https://github.com/MCreator/MCreator/commit/99acfc207105dc105e1c3bb09a0ad3477461ce7a
 * https://github.com/MCreator/MCreator/commit/0f6e7caafcb214663ac72753a1763ce3148230c9
-* https://github.com/MCreator/MCreator/commit/d04706524e959ad958a7e44467df843022bafdbc
 * Added new plant and fluid parameter: is ignited by lava
 * Added procedure dependency amount to the "taken from GUI slot" procedure trigger
-* Improved robustness and automated handling of missing references of deleted mod elements
+* Improved robustness and automated handling of missing references of deleted mod element
+* Added new world procedure blocks: spawn entity and get its server-side reference
 * [Bugfix] Configured features did not have a default mapping value specified
 * [Bugfix] Custom tooltips over GUI slots caused vanilla and custom tooltips to be shown one over another
 * [Bugfix] Custom item disappeared when dropped using keyboard shortcut with an inventory GUI open
