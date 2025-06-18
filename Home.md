@@ -12,7 +12,6 @@ Backports from EAP 2025.2.24711 [TODO - https://github.com/MCreator/MCreator/com
 * https://github.com/MCreator/MCreator/commit/b56e6c11e2a991eb2c608c0356415de3d8de0928
 * https://github.com/MCreator/MCreator/commit/8317e12ec5d6087410f5db5473b998aba14e7517
 * https://github.com/MCreator/MCreator/commit/99acfc207105dc105e1c3bb09a0ad3477461ce7a
-* https://github.com/MCreator/MCreator/commit/0f6e7caafcb214663ac72753a1763ce3148230c9
 * Added new plant and fluid parameter: is ignited by lava
 * Added procedure dependency amount to the "taken from GUI slot" procedure trigger
 * Improved robustness and automated handling of missing references of deleted mod element
