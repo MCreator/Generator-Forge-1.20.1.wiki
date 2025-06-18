@@ -15,7 +15,6 @@ Backports from EAP 2025.2.24711 [TODO - https://github.com/MCreator/MCreator/com
 * Added procedure dependency amount to the "taken from GUI slot" procedure trigger
 * Improved robustness and automated handling of missing references of deleted mod element
 * Added new world procedure blocks: spawn entity and get its server-side reference
-* The "has player item in inventory" procedure block no longer checks for a data component match
 * [Bugfix] Custom animal baby entity models were not scaled proportionally with the bounding box
 * [Bugfix] Configured features did not have a default mapping value specified
 * [Bugfix] Custom tooltips over GUI slots caused vanilla and custom tooltips to be shown one over another
