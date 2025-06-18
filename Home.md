@@ -7,7 +7,6 @@ Backports from EAP 2025.2.24711 [TODO - https://github.com/MCreator/MCreator/com
 
 * https://github.com/MCreator/MCreator/commit/42a922eda8ef9798ae8c17bba102485ec1ddd3c2
 * https://github.com/MCreator/MCreator/commit/82a450043d599f3a1ca5fde49c2b88aab7e4319e
-* https://github.com/MCreator/MCreator/commit/5d3b4470b48d10b9fcd085b288a139916c4a486a
 * https://github.com/MCreator/MCreator/commit/e171a7a2fb5a094d917ba3da89f0b34541fa68d3
 * https://github.com/MCreator/MCreator/commit/c165f288134c22eabd8b2192c088577c06af57a1
 * https://github.com/MCreator/MCreator/commit/7ca2adf1ebd409e7aabc4cccf37426a77aa2415a
@@ -23,6 +22,7 @@ Backports from EAP 2025.2.24711 [TODO - https://github.com/MCreator/MCreator/com
 * https://github.com/MCreator/MCreator/commit/d04706524e959ad958a7e44467df843022bafdbc
 * https://github.com/MCreator/MCreator/commit/d1da83a146436461950cb85abba3ec09c22f801b
 * Added new plant and fluid parameter: is ignited by lava
+* [Bugfix] Custom waterloggable double plants crashed the game when placed in some cases
 * [Bugfix] Custom fluids were missing the translation key for mods such as JEI or Mekanism
 * [Bugfix] Setting entity attack target to null using procedures didn't work
 * [Bugfix] Item mod element failed to generate in some cases
