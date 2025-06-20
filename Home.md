@@ -4,10 +4,9 @@ Download: https://mcreator.net/plugin/114284/minecraft-forge-1201-mod-generator
 
 Backports from EAP 2025.2.24711 [TODO - https://github.com/MCreator/MCreator/compare/2025.2.20614...2025.2.24711]:
 
-
-* https://github.com/MCreator/MCreator/commit/82a450043d599f3a1ca5fde49c2b88aab7e4319e
 * https://github.com/MCreator/MCreator/commit/9fa92ae5ba3289afb8064f3e13bbc60bf6ddcd37
 * https://github.com/MCreator/MCreator/commit/1ced4addd2f83e5cf80866eeb6477fbd728f9178
+* Added a new custom recipe parameter: items that unlock this recipe
 * Added new plant and fluid parameter: is ignited by lava
 * Added procedure dependency amount to the "taken from GUI slot" procedure trigger
 * Improved robustness and automated handling of missing references of deleted mod element
