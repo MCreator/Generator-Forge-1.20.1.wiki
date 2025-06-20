@@ -21,8 +21,6 @@ Backports from EAP 2025.2.24711 [TODO - https://github.com/MCreator/MCreator/com
 * [Bugfix] Setting entity attack target to null using procedures didn't work
 * [Bugfix] Item mod element failed to generate in some cases
 
-Additional check: check how switching between 1.21.4 and 1.20.1 works in both directions with new non-invasive workspace cleanup
-
 Backports from EAP 2025.2.20614 [LOCKED - https://github.com/MCreator/MCreator/compare/2025.2.16617...2025.2.20614]:
 
 * Support for 2D icons for items/tools in GUI
