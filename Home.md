@@ -4,7 +4,6 @@ Download: https://mcreator.net/plugin/114284/minecraft-forge-1201-mod-generator
 
 Backports from EAP 2025.2.24711 [LOCKED - https://github.com/MCreator/MCreator/compare/2025.2.20614...2025.2.24711]:
 
-* https://github.com/MCreator/MCreator/commit/9fa92ae5ba3289afb8064f3e13bbc60bf6ddcd37
 * Added support for Java models for custom item mod element
 * Added a new custom recipe parameter: items that unlock this recipe
 * Added new plant and fluid parameter: is ignited by lava
