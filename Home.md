@@ -47,5 +47,6 @@ Other:
 
 * Switched build toolkit to MDG
 * Improved generated code
+* Added support for making resource packs for 1.20.1
 * Added support for running test Minecraft client with data pack loaded in all worlds
 * [Bugfix] Some other minor improvements and fixes
