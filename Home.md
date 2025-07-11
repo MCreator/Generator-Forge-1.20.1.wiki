@@ -2,6 +2,10 @@ Download: https://mcreator.net/plugin/114284/minecraft-forge-1201-mod-generator
 
 # 2025.2-2.0.0
 
+* [Bugfix] Using a custom 3D Java model for the helmet caused build errors
+
+# 2025.2-2.0.0
+
 Backports from EAP 2025.2.24711 [LOCKED - https://github.com/MCreator/MCreator/compare/2025.2.20614...2025.2.24711]:
 
 * Added support for Java models for custom item mod element
