@@ -2,6 +2,7 @@ Download: https://mcreator.net/plugin/114284/minecraft-forge-1201-mod-generator
 
 # 2025.2-2.0.1
 
+* [Bugfix] Certain combinations of procedure blocks caused build errors
 * [Bugfix] Using a custom 3D Java model for the helmet caused build errors
 
 # 2025.2-2.0.0
