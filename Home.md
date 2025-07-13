@@ -1,9 +1,5 @@
 Download: https://mcreator.net/plugin/114284/minecraft-forge-1201-mod-generator
 
-# 2025.2-2.0.2
-
-* [Bugfix] Custom GUI image button display condition did not pass world coordinates
-
 # 2025.2-2.0.1
 
 * [Bugfix] Items with custom inventory texture did not have correct illumination in inventory
