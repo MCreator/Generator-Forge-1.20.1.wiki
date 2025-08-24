@@ -1,5 +1,11 @@
 Download: https://mcreator.net/plugin/114284/minecraft-forge-1201-mod-generator
 
+# 2025.2-2.0.2
+
+* [Bugfix] Custom features in sapling plant type were converted to oak tree
+* [Bugfix] Recipe unlock items did not work correctly with tags
+* [Bugfix] Some other minor improvements and fixes
+
 # 2025.2-2.0.1
 
 * [Bugfix] Items with custom inventory texture did not have correct illumination in inventory
